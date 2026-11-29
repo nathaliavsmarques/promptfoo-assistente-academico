@@ -1,0 +1,74 @@
+﻿name: Promptfoo Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Versao da Release (ex.: v1.0.1)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: self-hosted
+
+    steps:
+      - name: Checkout do repositorio
+        uses: actions/checkout@v4
+
+      - name: Validar numero da versao
+        shell: powershell
+        env:
+          RELEASE_VERSION: ${{ inputs.version }}
+        run: |
+          if ($env:RELEASE_VERSION -notmatch '^v[0-9]+\.[0-9]+\.[0-9]+$') {
+            throw "Formato invalido. Utilize vMAJOR.MINOR.PATCH, por exemplo v1.0.1."
+          }
+
+          git fetch --tags
+
+          $existingTag = git tag --list $env:RELEASE_VERSION
+
+          if ($existingTag) {
+            throw "A tag $env:RELEASE_VERSION ja existe. Escolha outra versao."
+          }
+
+      - name: Verificar ambiente
+        shell: powershell
+        run: |
+          node --version
+          promptfoo --version
+          ollama --version
+          ollama list
+
+      - name: Validar configuracao
+        shell: powershell
+        run: promptfoo validate
+
+      - name: Avaliar qualidade dos prompts
+        shell: powershell
+        env:
+          PROMPTFOO_PASS_RATE_THRESHOLD: "80"
+        run: promptfoo eval --no-cache
+
+      - name: Publicar Release no GitHub
+        if: success()
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.version }}
+          target_commitish: ${{ github.sha }}
+          name: ${{ inputs.version }} - Assistente Academico
+          generate_release_notes: true
+          body: |
+            ## Release do Assistente Academico
+
+            Versao aprovada pela avaliacao automatizada com Promptfoo.
+
+            - Modelo: Gemma 3 1B
+            - Execucao local: Ollama
+            - Avaliacao: Promptfoo
+            - Quality Gate: minimo de 80%
+            - Pipeline: GitHub Actions
