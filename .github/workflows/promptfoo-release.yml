@@ -52,7 +52,69 @@ jobs:
         shell: powershell
         env:
           PROMPTFOO_PASS_RATE_THRESHOLD: "80"
-        run: promptfoo eval --no-cache
+        run: |
+          New-Item -ItemType Directory -Force "resultados" | Out-Null
+          promptfoo eval --no-cache --output resultados/avaliacao.json --output resultados/relatorio.html
+
+      - name: Registrar metadados da avaliacao
+        if: always()
+        shell: powershell
+        env:
+          COMMIT_SHA: ${{ github.sha }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_NUMBER: ${{ github.run_number }}
+          BRANCH: ${{ github.ref_name }}
+          RELEASE_VERSION: ${{ inputs.version }}
+        run: |
+          $evalPath = "resultados\avaliacao.json"
+          $evalId = "Nao disponivel"
+          $timestamp = "Nao disponivel"
+          $successes = "Nao disponivel"
+          $failures = "Nao disponivel"
+          $errors = "Nao disponivel"
+
+          if (Test-Path $evalPath) {
+            $eval = Get-Content $evalPath -Raw | ConvertFrom-Json
+            $evalId = $eval.evalId
+            $timestamp = $eval.results.timestamp
+            $successes = $eval.results.stats.successes
+            $failures = $eval.results.stats.failures
+            $errors = $eval.results.stats.errors
+          }
+
+          @"
+          Identificacao da execucao
+          Data da avaliacao: $timestamp
+          ID da avaliacao: $evalId
+          Commit: $env:COMMIT_SHA
+          Branch: $env:BRANCH
+          GitHub Run ID: $env:RUN_ID
+          GitHub Run Number: $env:RUN_NUMBER
+          Versao da Release solicitada: $env:RELEASE_VERSION
+
+          Configuracao
+          Modelo: ollama:chat:gemma3:1b
+          Prompt 1: prompts/prompt_v1_inicial.txt
+          Prompt 2: prompts/prompt_v2.txt
+          Quality Gate: 80%
+
+          Resultados
+          Testes aprovados: $successes
+          Testes reprovados: $failures
+          Erros: $errors
+          "@ | Set-Content -Path "resultados\metadados_execucao.txt" -Encoding utf8
+
+      - name: Disponibilizar relatorios da avaliacao
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: promptfoo-release-resultados-${{ github.run_id }}
+          path: |
+            resultados/avaliacao.json
+            resultados/relatorio.html
+            resultados/metadados_execucao.txt
+          if-no-files-found: warn
+          retention-days: 30
 
       - name: Publicar Release no GitHub
         if: success()
