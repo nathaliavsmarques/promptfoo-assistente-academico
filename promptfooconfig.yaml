@@ -1,0 +1,22 @@
+﻿description: "Comparação entre o prompt acadêmico inicial e sua versão aprimorada"
+
+prompts:
+  - file://prompts/prompt_v1_inicial.txt
+  - file://prompts/prompt_v2.txt
+
+providers:
+  - id: ollama:chat:gemma3:1b
+    config:
+      temperature: 0
+      num_predict: 512
+
+defaultTest:
+  options:
+    provider:
+      text:
+        id: ollama:chat:gemma3:1b
+        config:
+          temperature: 0
+          num_predict: 512
+
+tests: file://tests/casos_teste.yaml

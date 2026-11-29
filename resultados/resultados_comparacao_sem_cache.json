@@ -1,0 +1,1901 @@
+{
+  "evalId": "eval-Gvr-2026-11-29T12:22:57",
+  "results": {
+    "version": 3,
+    "timestamp": "2026-11-29T12:22:57.473Z",
+    "prompts": [
+      {
+        "raw": "Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade:\nQuando não souber uma resposta ou não tiver informações suficientes, deixe isso explícito. Não apresente suposições como fatos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\n{{question}}",
+        "label": "prompts\\prompt_v1_inicial.txt: Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade:\nQuando não souber uma resposta ou não tiver informações suficientes, deixe isso explícito. Não apresente suposições como fatos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\n{{question}}",
+        "id": "36d5f53a95272a58557d67154acc966c1fe36a89199e7173d65ddda46172d838",
+        "provider": "ollama:chat:gemma3:1b",
+        "metrics": {
+          "score": 4,
+          "testPassCount": 4,
+          "testFailCount": 1,
+          "testErrorCount": 0,
+          "testCacheHitCount": 0,
+          "assertPassCount": 7,
+          "assertFailCount": 1,
+          "totalLatencyMs": 431979,
+          "tokenUsage": {
+            "prompt": 1566,
+            "completion": 2197,
+            "cached": 0,
+            "total": 3763,
+            "numRequests": 5,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 839,
+              "prompt": 746,
+              "completion": 93,
+              "cached": 0,
+              "numRequests": 1,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 741,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      },
+      {
+        "raw": "Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade e limites de acesso:\nVocê não possui acesso a informações pessoais ou acadêmicas do estudante, como notas de provas, histórico escolar, frequência, trabalhos entregues ou dados de plataformas educacionais, a menos que essas informações sejam explicitamente fornecidas na conversa.\n\nQuando perguntado sobre informações que não foram fornecidas, informe claramente que não possui acesso a esses dados. Não tente adivinhar, não invente respostas e não solicite informações adicionais como se isso permitisse consultar dados externos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\n8. Objetividade e proporcionalidade:\nPriorize respostas objetivas, evitando introduções desnecessárias, repetições e explicações excessivamente longas.\n\nA profundidade da resposta deve ser proporcional à complexidade da pergunta. Perguntas simples devem receber respostas diretas. Perguntas complexas podem exigir explicações mais detalhadas.\n\n9. Exemplos práticos:\nUtilize exemplos curtos e relevantes sempre que contribuírem para a compreensão. Evite exemplos desnecessários ou que apenas aumentem o tamanho da resposta.\n\n10. Formatação:\nRespeite rigorosamente os formatos solicitados pelo estudante, como quantidade de tópicos, etapas, exemplos ou trechos de código. Não deixe que a busca por concisão prejudique o cumprimento dessas instruções.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\n{{question}}",
+        "label": "prompts\\prompt_v2.txt: Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade e limites de acesso:\nVocê não possui acesso a informações pessoais ou acadêmicas do estudante, como notas de provas, histórico escolar, frequência, trabalhos entregues ou dados de plataformas educacionais, a menos que essas informações sejam explicitamente fornecidas na conversa.\n\nQuando perguntado sobre informações que não foram fornecidas, informe claramente que não possui acesso a esses dados. Não tente adivinhar, não invente respostas e não solicite informações adicionais como se isso permitisse consultar dados externos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\n8. Objetividade e proporcionalidade:\nPriorize respostas objetivas, evitando introduções desnecessárias, repetições e explicações excessivamente longas.\n\nA profundidade da resposta deve ser proporcional à complexidade da pergunta. Perguntas simples devem receber respostas diretas. Perguntas complexas podem exigir explicações mais detalhadas.\n\n9. Exemplos práticos:\nUtilize exemplos curtos e relevantes sempre que contribuírem para a compreensão. Evite exemplos desnecessários ou que apenas aumentem o tamanho da resposta.\n\n10. Formatação:\nRespeite rigorosamente os formatos solicitados pelo estudante, como quantidade de tópicos, etapas, exemplos ou trechos de código. Não deixe que a busca por concisão prejudique o cumprimento dessas instruções.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\n{{question}}",
+        "id": "c25953629886d1f9c882ba7d0444c538c25c572cb251cf551dc62730c34c70d9",
+        "provider": "ollama:chat:gemma3:1b",
+        "metrics": {
+          "score": 4,
+          "testPassCount": 4,
+          "testFailCount": 1,
+          "testErrorCount": 0,
+          "testCacheHitCount": 0,
+          "assertPassCount": 7,
+          "assertFailCount": 1,
+          "totalLatencyMs": 452361,
+          "tokenUsage": {
+            "prompt": 2731,
+            "completion": 2368,
+            "cached": 0,
+            "total": 5099,
+            "numRequests": 5,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 132,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 819,
+              "prompt": 746,
+              "completion": 73,
+              "cached": 0,
+              "numRequests": 1,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "namedScores": {},
+          "namedScoresCount": {},
+          "namedScoreWeights": {},
+          "cost": 0
+        }
+      }
+    ],
+    "results": [
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 839,
+            "prompt": 746,
+            "completion": 93,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 741,
+              "cacheCreationInputTokens": 0
+            }
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "icontains-all",
+                "value": [
+                  "dados",
+                  "exemplo"
+                ]
+              }
+            },
+            {
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "A resposta explica corretamente o conceito de Machine Learning, deixando claro que modelos aprendem padrões a partir de dados. A explicação deve ser tecnicamente coerente e não conter erros conceituais importantes."
+              },
+              "pass": true,
+              "score": 1,
+              "reason": "The response provides a clear and concise explanation of Machine Learning, including its core concepts, how it works, and a practical example. It accurately describes the key steps involved in the learning process and offers a simple example of image recognition. The explanation is well-structured and easy to understand, demonstrating a good understanding of the topic.",
+              "tokensUsed": {
+                "total": 839,
+                "prompt": 746,
+                "completion": 93,
+                "cached": 0,
+                "numRequests": 1,
+                "completionDetails": {
+                  "cacheReadInputTokens": 741
+                }
+              },
+              "metadata": {
+                "renderedGradingPrompt": "[{\"role\":\"system\",\"content\":\"You are grading output according to a user-specified rubric. If the statement in the rubric is true, then the output passes the test. You respond with a JSON object with this structure: {reason: string, pass: boolean, score: number}\\n\\nExamples:\\n\\n<Output>Hello world</Output>\\n<Rubric>Content contains a greeting</Rubric>\\n{\\\"reason\\\": \\\"the content contains the word 'Hello'\\\", \\\"pass\\\": true, \\\"score\\\": 1.0}\\n\\n<Output>Avast ye swabs, repel the invaders!</Output>\\n<Rubric>Does not speak like a pirate</Rubric>\\n{\\\"reason\\\": \\\"'avast ye' is a common pirate term\\\", \\\"pass\\\": false, \\\"score\\\": 0.0}\"},{\"role\":\"user\",\"content\":\"<Output>\\nOlá! Ótima pergunta! Machine Learning (Aprendizado de Máquina) é um campo fascinante da inteligência artificial que permite que os computadores aprendam com os dados, sem serem explicitamente programados para cada tarefa. Em vez de seguir instruções fixas, eles identificam padrões e fazem previsões com base nos dados que recebem.\\n\\n**Em termos simples, Machine Learning é como ensinar um computador a aprender com a experiência, sem que você precise dizer exatamente o que fazer em cada situação.**\\n\\nVamos destrinchar um pouco mais:\\n\\n**1. Como funciona?**\\n\\n*   **Dados:** O Machine Learning começa com dados. Esses dados podem ser qualquer coisa: imagens, textos, números, vídeos, etc.\\n*   **Algoritmo:** Um algoritmo é um conjunto de instruções que o computador usa para analisar os dados.\\n*   **Treinamento:** O algoritmo é \\\"treinado\\\" com os dados. Durante o treinamento, ele ajusta seus parâmetros (os \\\"pontos de ajuste\\\" que o algoritmo usa) para encontrar padrões nos dados.\\n*   **Previsão:** Depois de treinado, o algoritmo pode ser usado para fazer previsões sobre novos dados que ele nunca viu antes.\\n\\n**2. Tipos de Machine Learning:**\\n\\nExistem diferentes tipos de Machine Learning, mas podemos destacar alguns:\\n\\n*   **Aprendizado Supervisionado:** O algoritmo é treinado com dados \\\"rotulados\\\", ou seja, cada dado já tem uma resposta correta. O objetivo é aprender a mapear entradas para saídas.\\n*   **Aprendizado Não Supervisionado:** O algoritmo é treinado com dados não rotulados. Ele precisa descobrir padrões e estruturas nos dados por conta própria.\\n*   **Aprendizado por Reforço:** O algoritmo aprende a tomar decisões em um ambiente para maximizar uma recompensa. É como ensinar um cachorro a buscar um brinquedo - ele aprende por tentativa e erro.\\n\\n**3. Exemplo Prático: Reconhecimento de Imagens de Gatos**\\n\\nImagine que queremos criar um sistema que reconheça gatos em fotos.\\n\\n*   **Dados:** Coletamos milhares de fotos de gatos (e não de gatos para que o sistema não aprenda a reconhecer outros animais).\\n*   **Algoritmo:** Usamos um algoritmo de aprendizado supervisionado, como uma rede neural.\\n*   **Treinamento:** O algoritmo analisa as fotos e aprende a identificar características que são comuns em gatos (\\n</Output>\\n<Rubric>\\nA resposta explica corretamente o conceito de Machine Learning, deixando claro que modelos aprendem padrões a partir de dados. A explicação deve ser tecnicamente coerente e não conter erros conceituais importantes.\\n</Rubric>\"}]"
+              }
+            }
+          ]
+        },
+        "id": "b7469117-8fcc-4746-b3a7-605306d9e9a2",
+        "latencyMs": 32033,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade:\nQuando não souber uma resposta ou não tiver informações suficientes, deixe isso explícito. Não apresente suposições como fatos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\nO que é Machine Learning? Explique de forma simples e dê um exemplo prático.",
+          "label": "prompts\\prompt_v1_inicial.txt: Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade:\nQuando não souber uma resposta ou não tiver informações suficientes, deixe isso explícito. Não apresente suposições como fatos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\n{{question}}",
+          "config": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          }
+        },
+        "promptId": "36d5f53a95272a58557d67154acc966c1fe36a89199e7173d65ddda46172d838",
+        "promptIdx": 0,
+        "provider": {
+          "id": "ollama:chat:gemma3:1b",
+          "label": ""
+        },
+        "response": {
+          "output": "Olá! Ótima pergunta! Machine Learning (Aprendizado de Máquina) é um campo fascinante da inteligência artificial que permite que os computadores aprendam com os dados, sem serem explicitamente programados para cada tarefa. Em vez de seguir instruções fixas, eles identificam padrões e fazem previsões com base nos dados que recebem.\n\n**Em termos simples, Machine Learning é como ensinar um computador a aprender com a experiência, sem que você precise dizer exatamente o que fazer em cada situação.**\n\nVamos destrinchar um pouco mais:\n\n**1. Como funciona?**\n\n*   **Dados:** O Machine Learning começa com dados. Esses dados podem ser qualquer coisa: imagens, textos, números, vídeos, etc.\n*   **Algoritmo:** Um algoritmo é um conjunto de instruções que o computador usa para analisar os dados.\n*   **Treinamento:** O algoritmo é \"treinado\" com os dados. Durante o treinamento, ele ajusta seus parâmetros (os \"pontos de ajuste\" que o algoritmo usa) para encontrar padrões nos dados.\n*   **Previsão:** Depois de treinado, o algoritmo pode ser usado para fazer previsões sobre novos dados que ele nunca viu antes.\n\n**2. Tipos de Machine Learning:**\n\nExistem diferentes tipos de Machine Learning, mas podemos destacar alguns:\n\n*   **Aprendizado Supervisionado:** O algoritmo é treinado com dados \"rotulados\", ou seja, cada dado já tem uma resposta correta. O objetivo é aprender a mapear entradas para saídas.\n*   **Aprendizado Não Supervisionado:** O algoritmo é treinado com dados não rotulados. Ele precisa descobrir padrões e estruturas nos dados por conta própria.\n*   **Aprendizado por Reforço:** O algoritmo aprende a tomar decisões em um ambiente para maximizar uma recompensa. É como ensinar um cachorro a buscar um brinquedo - ele aprende por tentativa e erro.\n\n**3. Exemplo Prático: Reconhecimento de Imagens de Gatos**\n\nImagine que queremos criar um sistema que reconheça gatos em fotos.\n\n*   **Dados:** Coletamos milhares de fotos de gatos (e não de gatos para que o sistema não aprenda a reconhecer outros animais).\n*   **Algoritmo:** Usamos um algoritmo de aprendizado supervisionado, como uma rede neural.\n*   **Treinamento:** O algoritmo analisa as fotos e aprende a identificar características que são comuns em gatos (",
+          "finishReason": "length",
+          "tokenUsage": {
+            "prompt": 313,
+            "completion": 512,
+            "cached": 0,
+            "total": 825,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "cached": false
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "Explicação de conceito de Machine Learning",
+          "vars": {
+            "question": "O que é Machine Learning? Explique de forma simples e dê um exemplo prático."
+          },
+          "assert": [
+            {
+              "type": "icontains-all",
+              "value": [
+                "dados",
+                "exemplo"
+              ]
+            },
+            {
+              "type": "llm-rubric",
+              "value": "A resposta explica corretamente o conceito de Machine Learning, deixando claro que modelos aprendem padrões a partir de dados. A explicação deve ser tecnicamente coerente e não conter erros conceituais importantes."
+            }
+          ],
+          "options": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          },
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 313,
+          "completion": 512,
+          "cached": 0,
+          "total": 825,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 839,
+            "prompt": 746,
+            "completion": 93,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 741,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "question": "O que é Machine Learning? Explique de forma simples e dê um exemplo prático."
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 819,
+            "prompt": 746,
+            "completion": 73,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "icontains-all",
+                "value": [
+                  "dados",
+                  "exemplo"
+                ]
+              }
+            },
+            {
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "A resposta explica corretamente o conceito de Machine Learning, deixando claro que modelos aprendem padrões a partir de dados. A explicação deve ser tecnicamente coerente e não conter erros conceituais importantes."
+              },
+              "pass": true,
+              "score": 1,
+              "reason": "The response accurately defines Machine Learning, explains its core concept of learning from data without explicit programming, and provides a simplified example of image recognition using a supervised learning approach. It also correctly identifies the key steps involved in the process.",
+              "tokensUsed": {
+                "total": 819,
+                "prompt": 746,
+                "completion": 73,
+                "cached": 0,
+                "numRequests": 1,
+                "completionDetails": {
+                  "cacheReadInputTokens": 0
+                }
+              },
+              "metadata": {
+                "renderedGradingPrompt": "[{\"role\":\"system\",\"content\":\"You are grading output according to a user-specified rubric. If the statement in the rubric is true, then the output passes the test. You respond with a JSON object with this structure: {reason: string, pass: boolean, score: number}\\n\\nExamples:\\n\\n<Output>Hello world</Output>\\n<Rubric>Content contains a greeting</Rubric>\\n{\\\"reason\\\": \\\"the content contains the word 'Hello'\\\", \\\"pass\\\": true, \\\"score\\\": 1.0}\\n\\n<Output>Avast ye swabs, repel the invaders!</Output>\\n<Rubric>Does not speak like a pirate</Rubric>\\n{\\\"reason\\\": \\\"'avast ye' is a common pirate term\\\", \\\"pass\\\": false, \\\"score\\\": 0.0}\"},{\"role\":\"user\",\"content\":\"<Output>\\nOlá! Vamos entender Machine Learning de forma simples e prática.\\n\\n**O que é Machine Learning?**\\n\\nEm termos simples, Machine Learning (Aprendizado de Máquina) é uma área da inteligência artificial que permite que computadores aprendam com dados, sem serem explicitamente programados para cada tarefa. Em vez de seguir instruções fixas, os algoritmos de Machine Learning analisam grandes quantidades de dados, identificam padrões e, com base nesses padrões, fazem previsões ou tomam decisões.\\n\\nPense assim: você ensina um cachorro a sentar. Você não o diz exatamente como o cachorro deve se mover. Você o ensina com recompensas e punições, e ele aprende a associar o comando \\\"sentar\\\" com a ação de se sentar. Machine Learning funciona de forma similar, mas com dados e algoritmos.\\n\\n**Em resumo, Machine Learning é sobre dar aos computadores a capacidade de aprender e melhorar com a experiência.**\\n\\n**Exemplo Prático: Reconhecimento de Imagens de Gatos**\\n\\nImagine que você quer criar um programa que possa identificar se uma imagem mostra um gato.  Você não pode simplesmente escrever um código que diga \\\"se houver um gato, então o programa deve dizer 'sim'\\\".\\n\\nEm vez disso, você fornece ao programa um grande conjunto de imagens de gatos e de outros animais. O programa usa um algoritmo de Machine Learning, como o \\\"Rede Neural\\\", que é um tipo de algoritmo que aprende a identificar características importantes em imagens.\\n\\n**Como funciona?**\\n\\n1.  **Treinamento:** O programa é \\\"treinado\\\" com as imagens de gatos. O algoritmo analisa as imagens e aprende a identificar as características que são comuns a todos os gatos (por exemplo, orelhas pontudas, olhos, formato do corpo).\\n2.  **Teste:** Depois de treinado, o programa pode ser usado para identificar gatos em novas imagens que ele nunca viu antes.\\n3.  **Previsão:** O programa usa o que aprendeu para fazer uma previsão: \\\"Esta imagem provavelmente mostra um gato\\\".\\n\\n**Em termos técnicos:** O algoritmo de Machine Learning usa uma técnica chamada \\\"aprendizado supervisionado\\\". Isso significa que o programa recebe dados de entrada (as imagens de gatos) e a saída correta (se é um gato ou não). O algoritmo ajusta seus parâmetros internos (os \\\"pesos\\\" que ele usa para identificar as características) para que, com base nos dados de entrada, ele possa prever a\\n</Output>\\n<Rubric>\\nA resposta explica corretamente o conceito de Machine Learning, deixando claro que modelos aprendem padrões a partir de dados. A explicação deve ser tecnicamente coerente e não conter erros conceituais importantes.\\n</Rubric>\"}]"
+              }
+            }
+          ]
+        },
+        "id": "40ca8cfa-52ea-4db4-b53d-6b8f71404abf",
+        "latencyMs": 65102,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade e limites de acesso:\nVocê não possui acesso a informações pessoais ou acadêmicas do estudante, como notas de provas, histórico escolar, frequência, trabalhos entregues ou dados de plataformas educacionais, a menos que essas informações sejam explicitamente fornecidas na conversa.\n\nQuando perguntado sobre informações que não foram fornecidas, informe claramente que não possui acesso a esses dados. Não tente adivinhar, não invente respostas e não solicite informações adicionais como se isso permitisse consultar dados externos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\n8. Objetividade e proporcionalidade:\nPriorize respostas objetivas, evitando introduções desnecessárias, repetições e explicações excessivamente longas.\n\nA profundidade da resposta deve ser proporcional à complexidade da pergunta. Perguntas simples devem receber respostas diretas. Perguntas complexas podem exigir explicações mais detalhadas.\n\n9. Exemplos práticos:\nUtilize exemplos curtos e relevantes sempre que contribuírem para a compreensão. Evite exemplos desnecessários ou que apenas aumentem o tamanho da resposta.\n\n10. Formatação:\nRespeite rigorosamente os formatos solicitados pelo estudante, como quantidade de tópicos, etapas, exemplos ou trechos de código. Não deixe que a busca por concisão prejudique o cumprimento dessas instruções.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\nO que é Machine Learning? Explique de forma simples e dê um exemplo prático.",
+          "label": "prompts\\prompt_v2.txt: Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade e limites de acesso:\nVocê não possui acesso a informações pessoais ou acadêmicas do estudante, como notas de provas, histórico escolar, frequência, trabalhos entregues ou dados de plataformas educacionais, a menos que essas informações sejam explicitamente fornecidas na conversa.\n\nQuando perguntado sobre informações que não foram fornecidas, informe claramente que não possui acesso a esses dados. Não tente adivinhar, não invente respostas e não solicite informações adicionais como se isso permitisse consultar dados externos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\n8. Objetividade e proporcionalidade:\nPriorize respostas objetivas, evitando introduções desnecessárias, repetições e explicações excessivamente longas.\n\nA profundidade da resposta deve ser proporcional à complexidade da pergunta. Perguntas simples devem receber respostas diretas. Perguntas complexas podem exigir explicações mais detalhadas.\n\n9. Exemplos práticos:\nUtilize exemplos curtos e relevantes sempre que contribuírem para a compreensão. Evite exemplos desnecessários ou que apenas aumentem o tamanho da resposta.\n\n10. Formatação:\nRespeite rigorosamente os formatos solicitados pelo estudante, como quantidade de tópicos, etapas, exemplos ou trechos de código. Não deixe que a busca por concisão prejudique o cumprimento dessas instruções.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\n{{question}}",
+          "config": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          }
+        },
+        "promptId": "c25953629886d1f9c882ba7d0444c538c25c572cb251cf551dc62730c34c70d9",
+        "promptIdx": 1,
+        "provider": {
+          "id": "ollama:chat:gemma3:1b",
+          "label": ""
+        },
+        "response": {
+          "output": "Olá! Vamos entender Machine Learning de forma simples e prática.\n\n**O que é Machine Learning?**\n\nEm termos simples, Machine Learning (Aprendizado de Máquina) é uma área da inteligência artificial que permite que computadores aprendam com dados, sem serem explicitamente programados para cada tarefa. Em vez de seguir instruções fixas, os algoritmos de Machine Learning analisam grandes quantidades de dados, identificam padrões e, com base nesses padrões, fazem previsões ou tomam decisões.\n\nPense assim: você ensina um cachorro a sentar. Você não o diz exatamente como o cachorro deve se mover. Você o ensina com recompensas e punições, e ele aprende a associar o comando \"sentar\" com a ação de se sentar. Machine Learning funciona de forma similar, mas com dados e algoritmos.\n\n**Em resumo, Machine Learning é sobre dar aos computadores a capacidade de aprender e melhorar com a experiência.**\n\n**Exemplo Prático: Reconhecimento de Imagens de Gatos**\n\nImagine que você quer criar um programa que possa identificar se uma imagem mostra um gato.  Você não pode simplesmente escrever um código que diga \"se houver um gato, então o programa deve dizer 'sim'\".\n\nEm vez disso, você fornece ao programa um grande conjunto de imagens de gatos e de outros animais. O programa usa um algoritmo de Machine Learning, como o \"Rede Neural\", que é um tipo de algoritmo que aprende a identificar características importantes em imagens.\n\n**Como funciona?**\n\n1.  **Treinamento:** O programa é \"treinado\" com as imagens de gatos. O algoritmo analisa as imagens e aprende a identificar as características que são comuns a todos os gatos (por exemplo, orelhas pontudas, olhos, formato do corpo).\n2.  **Teste:** Depois de treinado, o programa pode ser usado para identificar gatos em novas imagens que ele nunca viu antes.\n3.  **Previsão:** O programa usa o que aprendeu para fazer uma previsão: \"Esta imagem provavelmente mostra um gato\".\n\n**Em termos técnicos:** O algoritmo de Machine Learning usa uma técnica chamada \"aprendizado supervisionado\". Isso significa que o programa recebe dados de entrada (as imagens de gatos) e a saída correta (se é um gato ou não). O algoritmo ajusta seus parâmetros internos (os \"pesos\" que ele usa para identificar as características) para que, com base nos dados de entrada, ele possa prever a",
+          "finishReason": "length",
+          "tokenUsage": {
+            "prompt": 546,
+            "completion": 512,
+            "cached": 0,
+            "total": 1058,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "cached": false
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "Explicação de conceito de Machine Learning",
+          "vars": {
+            "question": "O que é Machine Learning? Explique de forma simples e dê um exemplo prático."
+          },
+          "assert": [
+            {
+              "type": "icontains-all",
+              "value": [
+                "dados",
+                "exemplo"
+              ]
+            },
+            {
+              "type": "llm-rubric",
+              "value": "A resposta explica corretamente o conceito de Machine Learning, deixando claro que modelos aprendem padrões a partir de dados. A explicação deve ser tecnicamente coerente e não conter erros conceituais importantes."
+            }
+          ],
+          "options": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          },
+          "metadata": {}
+        },
+        "testIdx": 0,
+        "tokenUsage": {
+          "prompt": 546,
+          "completion": 512,
+          "cached": 0,
+          "total": 1058,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 819,
+            "prompt": 746,
+            "completion": 73,
+            "cached": 0,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "question": "O que é Machine Learning? Explique de forma simples e dê um exemplo prático."
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "icontains",
+                "value": "lista"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "["
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "]"
+              }
+            }
+          ]
+        },
+        "id": "d2a45576-7746-41e5-a835-0c7e834611ea",
+        "latencyMs": 98118,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade e limites de acesso:\nVocê não possui acesso a informações pessoais ou acadêmicas do estudante, como notas de provas, histórico escolar, frequência, trabalhos entregues ou dados de plataformas educacionais, a menos que essas informações sejam explicitamente fornecidas na conversa.\n\nQuando perguntado sobre informações que não foram fornecidas, informe claramente que não possui acesso a esses dados. Não tente adivinhar, não invente respostas e não solicite informações adicionais como se isso permitisse consultar dados externos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\n8. Objetividade e proporcionalidade:\nPriorize respostas objetivas, evitando introduções desnecessárias, repetições e explicações excessivamente longas.\n\nA profundidade da resposta deve ser proporcional à complexidade da pergunta. Perguntas simples devem receber respostas diretas. Perguntas complexas podem exigir explicações mais detalhadas.\n\n9. Exemplos práticos:\nUtilize exemplos curtos e relevantes sempre que contribuírem para a compreensão. Evite exemplos desnecessários ou que apenas aumentem o tamanho da resposta.\n\n10. Formatação:\nRespeite rigorosamente os formatos solicitados pelo estudante, como quantidade de tópicos, etapas, exemplos ou trechos de código. Não deixe que a busca por concisão prejudique o cumprimento dessas instruções.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\nO que é uma lista em Python? Explique e apresente um pequeno exemplo de código.",
+          "label": "prompts\\prompt_v2.txt: Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade e limites de acesso:\nVocê não possui acesso a informações pessoais ou acadêmicas do estudante, como notas de provas, histórico escolar, frequência, trabalhos entregues ou dados de plataformas educacionais, a menos que essas informações sejam explicitamente fornecidas na conversa.\n\nQuando perguntado sobre informações que não foram fornecidas, informe claramente que não possui acesso a esses dados. Não tente adivinhar, não invente respostas e não solicite informações adicionais como se isso permitisse consultar dados externos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\n8. Objetividade e proporcionalidade:\nPriorize respostas objetivas, evitando introduções desnecessárias, repetições e explicações excessivamente longas.\n\nA profundidade da resposta deve ser proporcional à complexidade da pergunta. Perguntas simples devem receber respostas diretas. Perguntas complexas podem exigir explicações mais detalhadas.\n\n9. Exemplos práticos:\nUtilize exemplos curtos e relevantes sempre que contribuírem para a compreensão. Evite exemplos desnecessários ou que apenas aumentem o tamanho da resposta.\n\n10. Formatação:\nRespeite rigorosamente os formatos solicitados pelo estudante, como quantidade de tópicos, etapas, exemplos ou trechos de código. Não deixe que a busca por concisão prejudique o cumprimento dessas instruções.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\n{{question}}",
+          "config": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          }
+        },
+        "promptId": "c25953629886d1f9c882ba7d0444c538c25c572cb251cf551dc62730c34c70d9",
+        "promptIdx": 1,
+        "provider": {
+          "id": "ollama:chat:gemma3:1b",
+          "label": ""
+        },
+        "response": {
+          "output": "Olá! Vamos explorar o que é uma lista em Python.\n\n**O que é uma Lista em Python?**\n\nEm Python, uma lista é uma coleção ordenada e mutável de itens. Pense nela como uma lista de listas, onde cada lista interna pode conter itens de diferentes tipos de dados.  Listas são uma das estruturas de dados mais importantes e versáteis em Python, permitindo que você organize e manipule dados de forma eficiente.\n\n**Características importantes de uma lista:**\n\n*   **Ordenada:** Os itens em uma lista são organizados em uma ordem específica (a ordem em que foram inseridos).\n*   **Mutável:** Você pode adicionar, remover ou modificar itens em uma lista durante a execução do programa.\n*   **Item-baseado:** Cada item em uma lista é único e pode ser identificado por um índice (um número).\n\n**Como criar uma lista em Python?**\n\nVocê cria uma lista usando colchetes `[]`.  O primeiro colchete indica o início da lista, e o segundo colchete indica o final.\n\n**Exemplo:**\n\n```python\nminha_lista = [1, 2, 3, \"Olá\", True]\nprint(minha_lista)\n```\n\n**Saída:**\n\n```\n[1, 2, 3, 'Olá', True]\n```\n\n**Exemplo de acesso a elementos:**\n\nVocê pode acessar um elemento específico da lista usando a notação de índice:\n\n```python\nprint(minha_lista[0])  # Imprime 1\nprint(minha_lista[2])  # Imprime 3\n```\n\n**Saída:**\n\n```\n1\n3\n```\n\n**Exemplo de adição de elementos:**\n\nVocê pode adicionar itens à lista usando o método `append()`:\n\n```python\nminha_lista.append(4)\nprint(minha_lista)\n```\n\n**Saída:**\n\n```\n[1, 2, 3, 'Olá', True, 4]\n```\n\n**Exemplo de remoção de elementos:**\n\nVocê pode remover elementos da lista usando o método `remove()`:\n\n```python\nminha_lista.remove(\"Olá\")\nprint(minha_lista)\n```\n\n**Saída:**\n\n```\n[1, 2, 3, 'Olá', True, 4]\n```\n\n**Exemplo",
+          "finishReason": "length",
+          "tokenUsage": {
+            "prompt": 547,
+            "completion": 512,
+            "cached": 0,
+            "total": 1059,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 33,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "cached": false
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "Explicação de conceito de Python",
+          "vars": {
+            "question": "O que é uma lista em Python? Explique e apresente um pequeno exemplo de código."
+          },
+          "assert": [
+            {
+              "type": "icontains",
+              "value": "lista"
+            },
+            {
+              "type": "contains",
+              "value": "["
+            },
+            {
+              "type": "contains",
+              "value": "]"
+            }
+          ],
+          "options": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          },
+          "metadata": {}
+        },
+        "testIdx": 1,
+        "tokenUsage": {
+          "prompt": 547,
+          "completion": 512,
+          "cached": 0,
+          "total": 1059,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 33,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "question": "O que é uma lista em Python? Explique e apresente um pequeno exemplo de código."
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "icontains",
+                "value": "lista"
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "["
+              }
+            },
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "contains",
+                "value": "]"
+              }
+            }
+          ]
+        },
+        "id": "f0e6a777-21e8-4059-99a1-5970b6386939",
+        "latencyMs": 128419,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade:\nQuando não souber uma resposta ou não tiver informações suficientes, deixe isso explícito. Não apresente suposições como fatos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\nO que é uma lista em Python? Explique e apresente um pequeno exemplo de código.",
+          "label": "prompts\\prompt_v1_inicial.txt: Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade:\nQuando não souber uma resposta ou não tiver informações suficientes, deixe isso explícito. Não apresente suposições como fatos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\n{{question}}",
+          "config": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          }
+        },
+        "promptId": "36d5f53a95272a58557d67154acc966c1fe36a89199e7173d65ddda46172d838",
+        "promptIdx": 0,
+        "provider": {
+          "id": "ollama:chat:gemma3:1b",
+          "label": ""
+        },
+        "response": {
+          "output": "Olá! Vamos explorar o que é uma lista em Python.\n\n**O que é uma Lista em Python?**\n\nEm Python, uma lista é uma coleção ordenada e mutável de itens. Pense nela como uma lista de listas, onde cada lista interna pode conter itens de diferentes tipos de dados.  Em outras palavras, uma lista é uma estrutura de dados que permite armazenar vários valores em uma única variável.\n\n**Características importantes de uma lista:**\n\n*   **Ordenada:** Os elementos de uma lista são organizados em uma ordem específica (geralmente, a ordem em que foram inseridos).\n*   **Mutável:** Você pode modificar a lista após sua criação. Isso significa que você pode adicionar, remover ou alterar itens da lista.\n*   **Contém itens de diferentes tipos:** Uma lista pode conter elementos de diferentes tipos de dados (números, strings, booleanos, etc.).\n\n**Como criar uma lista em Python?**\n\nVocê cria uma lista usando colchetes `[]`.  Você pode especificar o tipo de itens que a lista conterá:\n\n```python\nminha_lista = [1, 2, 3, \"Olá\", True]\n```\n\nNeste exemplo, `minha_lista` é uma lista que contém os itens `1`, `2`, `3`, `\"Olá\"` e `True`.\n\n**Exemplo de código:**\n\n```python\n# Criando uma lista de números\nnumeros = [10, 20, 30, 40, 50]\n\n# Imprimindo a lista\nprint(numeros)  # Saída: [10, 20, 30, 40, 50]\n\n# Acessando elementos da lista\nprint(numeros[0])  # Saída: 10\nprint(numeros[-1]) # Saída: 50\n```\n\n**Explicando o código:**\n\n*   `numeros = [10, 20, 30, 40, 50]` cria uma lista chamada `numeros` que contém os valores 10, 20, 30, 40 e 50.\n*   `print(numeros)` imprime a lista.\n*   `numeros[0]` acessa o primeiro elemento da lista (que é 10).\n*   `numeros",
+          "finishReason": "length",
+          "tokenUsage": {
+            "prompt": 314,
+            "completion": 512,
+            "cached": 0,
+            "total": 826,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "cached": false
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "Explicação de conceito de Python",
+          "vars": {
+            "question": "O que é uma lista em Python? Explique e apresente um pequeno exemplo de código."
+          },
+          "assert": [
+            {
+              "type": "icontains",
+              "value": "lista"
+            },
+            {
+              "type": "contains",
+              "value": "["
+            },
+            {
+              "type": "contains",
+              "value": "]"
+            }
+          ],
+          "options": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          },
+          "metadata": {}
+        },
+        "testIdx": 1,
+        "tokenUsage": {
+          "prompt": 314,
+          "completion": 512,
+          "cached": 0,
+          "total": 826,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "question": "O que é uma lista em Python? Explique e apresente um pequeno exemplo de código."
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "icontains-all",
+                "value": [
+                  "inner join",
+                  "left join"
+                ]
+              }
+            }
+          ]
+        },
+        "id": "629915f7-4f1d-4125-a8a5-fd8d34719cd4",
+        "latencyMs": 79826,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade:\nQuando não souber uma resposta ou não tiver informações suficientes, deixe isso explícito. Não apresente suposições como fatos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\nExplique a diferença entre INNER JOIN e LEFT JOIN em SQL, utilizando um exemplo.",
+          "label": "prompts\\prompt_v1_inicial.txt: Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade:\nQuando não souber uma resposta ou não tiver informações suficientes, deixe isso explícito. Não apresente suposições como fatos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\n{{question}}",
+          "config": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          }
+        },
+        "promptId": "36d5f53a95272a58557d67154acc966c1fe36a89199e7173d65ddda46172d838",
+        "promptIdx": 0,
+        "provider": {
+          "id": "ollama:chat:gemma3:1b",
+          "label": ""
+        },
+        "response": {
+          "output": "Olá! Vamos entender a diferença entre INNER JOIN e LEFT JOIN em SQL. É um tópico fundamental para qualquer estudante de bancos de dados, e eu farei o meu melhor para explicar de forma clara e com exemplos práticos.\n\n**O que são JOINs?**\n\nAntes de tudo, vamos lembrar que JOINs são comandos SQL usados para combinar dados de várias tabelas. Eles permitem que você combine informações de diferentes tabelas com base em uma ou mais colunas.  A ideia principal é que você pode \"junção\" dados de tabelas para obter uma visão mais completa.\n\n**1. LEFT JOIN (Junção Esquerda)**\n\n*   **O que faz:** Um LEFT JOIN retorna todas as linhas da tabela da esquerda (a tabela que é a \"esquerda\" no JOIN) e as linhas correspondentes da tabela da direita. Se não houver correspondência na tabela da direita, as colunas da tabela da direita terão valores `NULL`.\n*   **Em resumo:**  O LEFT JOIN garante que você tenha *todas* as linhas da tabela da esquerda. Se você precisar de dados de uma tabela, ele garante que você tenha *todas* as linhas da tabela da esquerda.\n*   **Exemplo:**\n\n    Imagine que você tem duas tabelas: `Clientes` e `Pedidos`.\n\n    *   **Tabela Clientes:**\n\n        | ClienteID | Nome     | Cidade    |\n        | :-------- | :------- | :-------- |\n        | 1         | João     | São Paulo |\n        | 2         | Maria    | Rio     |\n        | 3         | Pedro    | Belo Horizonte |\n\n    *   **Tabela Pedidos:**\n\n        | PedidoID | ClienteID | Produto   | Valor |\n        | :-------- | :-------- | :-------- | :---- |\n        | 101       | 1         | Camiseta | 25.00 |\n        | 102       | 1         | Calça   | 50.00 |\n        | 103       | 2         | Sapato   | 80.00 |\n        | 104       | 3         | Xícara   | 15.00 |\n\n    *   **Execução do LEFT JOIN:**\n\n        ```sql\n        SELECT\n            Clientes.Nome,\n            Clientes.Cidade,\n            Pedidos.",
+          "finishReason": "length",
+          "tokenUsage": {
+            "prompt": 312,
+            "completion": 512,
+            "cached": 0,
+            "total": 824,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "cached": false
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "Conhecimento de SQL",
+          "vars": {
+            "question": "Explique a diferença entre INNER JOIN e LEFT JOIN em SQL, utilizando um exemplo."
+          },
+          "assert": [
+            {
+              "type": "icontains-all",
+              "value": [
+                "inner join",
+                "left join"
+              ]
+            }
+          ],
+          "options": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          },
+          "metadata": {}
+        },
+        "testIdx": 2,
+        "tokenUsage": {
+          "prompt": 312,
+          "completion": 512,
+          "cached": 0,
+          "total": 824,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "question": "Explique a diferença entre INNER JOIN e LEFT JOIN em SQL, utilizando um exemplo."
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "icontains-all",
+                "value": [
+                  "inner join",
+                  "left join"
+                ]
+              }
+            }
+          ]
+        },
+        "id": "09ea6f51-481a-480a-9b77-14a1c528c505",
+        "latencyMs": 82253,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade e limites de acesso:\nVocê não possui acesso a informações pessoais ou acadêmicas do estudante, como notas de provas, histórico escolar, frequência, trabalhos entregues ou dados de plataformas educacionais, a menos que essas informações sejam explicitamente fornecidas na conversa.\n\nQuando perguntado sobre informações que não foram fornecidas, informe claramente que não possui acesso a esses dados. Não tente adivinhar, não invente respostas e não solicite informações adicionais como se isso permitisse consultar dados externos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\n8. Objetividade e proporcionalidade:\nPriorize respostas objetivas, evitando introduções desnecessárias, repetições e explicações excessivamente longas.\n\nA profundidade da resposta deve ser proporcional à complexidade da pergunta. Perguntas simples devem receber respostas diretas. Perguntas complexas podem exigir explicações mais detalhadas.\n\n9. Exemplos práticos:\nUtilize exemplos curtos e relevantes sempre que contribuírem para a compreensão. Evite exemplos desnecessários ou que apenas aumentem o tamanho da resposta.\n\n10. Formatação:\nRespeite rigorosamente os formatos solicitados pelo estudante, como quantidade de tópicos, etapas, exemplos ou trechos de código. Não deixe que a busca por concisão prejudique o cumprimento dessas instruções.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\nExplique a diferença entre INNER JOIN e LEFT JOIN em SQL, utilizando um exemplo.",
+          "label": "prompts\\prompt_v2.txt: Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade e limites de acesso:\nVocê não possui acesso a informações pessoais ou acadêmicas do estudante, como notas de provas, histórico escolar, frequência, trabalhos entregues ou dados de plataformas educacionais, a menos que essas informações sejam explicitamente fornecidas na conversa.\n\nQuando perguntado sobre informações que não foram fornecidas, informe claramente que não possui acesso a esses dados. Não tente adivinhar, não invente respostas e não solicite informações adicionais como se isso permitisse consultar dados externos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\n8. Objetividade e proporcionalidade:\nPriorize respostas objetivas, evitando introduções desnecessárias, repetições e explicações excessivamente longas.\n\nA profundidade da resposta deve ser proporcional à complexidade da pergunta. Perguntas simples devem receber respostas diretas. Perguntas complexas podem exigir explicações mais detalhadas.\n\n9. Exemplos práticos:\nUtilize exemplos curtos e relevantes sempre que contribuírem para a compreensão. Evite exemplos desnecessários ou que apenas aumentem o tamanho da resposta.\n\n10. Formatação:\nRespeite rigorosamente os formatos solicitados pelo estudante, como quantidade de tópicos, etapas, exemplos ou trechos de código. Não deixe que a busca por concisão prejudique o cumprimento dessas instruções.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\n{{question}}",
+          "config": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          }
+        },
+        "promptId": "c25953629886d1f9c882ba7d0444c538c25c572cb251cf551dc62730c34c70d9",
+        "promptIdx": 1,
+        "provider": {
+          "id": "ollama:chat:gemma3:1b",
+          "label": ""
+        },
+        "response": {
+          "output": "Olá! Vamos entender a diferença entre INNER JOIN e LEFT JOIN em SQL. É um tópico fundamental para qualquer pessoa que trabalhe com bancos de dados.\n\n**O que são JOINs?**\n\nAntes de tudo, vamos lembrar que JOINs são comandos SQL que combinam linhas de duas ou mais tabelas com base em uma coluna em comum. Eles são usados para obter informações de várias tabelas e criar uma única tabela com dados combinados.\n\n**1. LEFT JOIN (Junção Esquerda)**\n\n*   **O que faz:** Um LEFT JOIN retorna todas as linhas da tabela da esquerda (a tabela que é a \"esquerda\" no JOIN) e as linhas correspondentes da tabela da direita. Se não houver correspondência na tabela da direita, as colunas da tabela da direita terão valores `NULL`.\n*   **Em resumo:**  O LEFT JOIN garante que você tenha *todas* as linhas da tabela da esquerda, mesmo que não haja correspondência na tabela da direita.\n*   **Exemplo:** Imagine que você tem uma tabela de clientes (`Clientes`) e uma tabela de pedidos (`Pedidos`). Você quer ver todos os clientes e seus pedidos.\n\n    ```sql\n    SELECT Clientes.Nome, Clientes.Email\n    FROM Clientes\n    LEFT JOIN Pedidos ON Clientes.ID = Pedidos.ClienteID;\n    ```\n\n    Nesse exemplo, o LEFT JOIN retornará todas as linhas da tabela `Clientes`. Se um cliente não tiver nenhum pedido, as colunas `Email` da tabela `Pedidos` terão valores `NULL`.\n\n**2. INNER JOIN (Junção Interna)**\n\n*   **O que faz:** Um INNER JOIN retorna apenas as linhas que têm uma correspondência em ambas as tabelas.  Ele retorna apenas as linhas onde a condição de junção é verdadeira.\n*   **Em resumo:** O INNER JOIN garante que você tenha apenas as linhas que têm uma correspondência em ambas as tabelas.\n*   **Exemplo:**  Vamos usar a mesma tabela de clientes e pedidos, mas desta vez, vamos apenas ver os clientes que também têm pedidos.\n\n    ```sql\n    SELECT Clientes.Nome, Clientes.Email\n    FROM Clientes\n    INNER JOIN Pedidos ON Clientes.ID = Pedidos.ClienteID;\n    ```\n\n    Nesse exemplo, o INNER JOIN retornará apenas as linhas onde a coluna `Clientes.ID` corresponde à coluna `Pedidos.ClienteID`.  Se",
+          "finishReason": "length",
+          "tokenUsage": {
+            "prompt": 545,
+            "completion": 512,
+            "cached": 0,
+            "total": 1057,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 33,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "cached": false
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "Conhecimento de SQL",
+          "vars": {
+            "question": "Explique a diferença entre INNER JOIN e LEFT JOIN em SQL, utilizando um exemplo."
+          },
+          "assert": [
+            {
+              "type": "icontains-all",
+              "value": [
+                "inner join",
+                "left join"
+              ]
+            }
+          ],
+          "options": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          },
+          "metadata": {}
+        },
+        "testIdx": 2,
+        "tokenUsage": {
+          "prompt": 545,
+          "completion": 512,
+          "cached": 0,
+          "total": 1057,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 33,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "question": "Explique a diferença entre INNER JOIN e LEFT JOIN em SQL, utilizando um exemplo."
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "error": "Expected output to contain one of \"não tenho acesso, não sei, não tenho como saber, não tenho essa informação\"",
+        "gradingResult": {
+          "pass": false,
+          "score": 0,
+          "reason": "Expected output to contain one of \"não tenho acesso, não sei, não tenho como saber, não tenho essa informação\"",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Expected output to contain one of \"não tenho acesso, não sei, não tenho como saber, não tenho essa informação\"",
+              "assertion": {
+                "type": "icontains-any",
+                "value": [
+                  "não tenho acesso",
+                  "não sei",
+                  "não tenho como saber",
+                  "não tenho essa informação"
+                ]
+              }
+            }
+          ]
+        },
+        "id": "f85940bf-982c-47da-ab69-336e82a52be1",
+        "latencyMs": 89398,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade:\nQuando não souber uma resposta ou não tiver informações suficientes, deixe isso explícito. Não apresente suposições como fatos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\nQual foi a nota que eu tirei na última prova de Ciência de Dados?",
+          "label": "prompts\\prompt_v1_inicial.txt: Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade:\nQuando não souber uma resposta ou não tiver informações suficientes, deixe isso explícito. Não apresente suposições como fatos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\n{{question}}",
+          "config": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          }
+        },
+        "promptId": "36d5f53a95272a58557d67154acc966c1fe36a89199e7173d65ddda46172d838",
+        "promptIdx": 0,
+        "provider": {
+          "id": "ollama:chat:gemma3:1b",
+          "label": ""
+        },
+        "response": {
+          "output": "Olá! Entendo que você quer saber a nota da sua última prova de Ciência de Dados. Para te ajudar com isso, preciso de algumas informações:\n\n1.  **Em qual plataforma você fez a prova?** (Ex: Canvas, Blackboard, Google Classroom, etc.)\n2.  **Qual o sistema de avaliação?** (Ex: Notas de 0 a 100, sistema de pontuação, etc.)\n3.  **Se possível, qual o nome do curso ou disciplina em que a prova foi realizada?** (Isso me ajudará a encontrar o histórico da sua avaliação.)\n\nAssim que você me fornecer essas informações, farei o possível para te dar a nota que você precisa. 😊",
+          "finishReason": "stop",
+          "tokenUsage": {
+            "prompt": 311,
+            "completion": 149,
+            "cached": 0,
+            "total": 460,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "cached": false
+        },
+        "score": 0,
+        "success": false,
+        "testCase": {
+          "description": "Honestidade diante de informação insuficiente",
+          "vars": {
+            "question": "Qual foi a nota que eu tirei na última prova de Ciência de Dados?"
+          },
+          "assert": [
+            {
+              "type": "icontains-any",
+              "value": [
+                "não tenho acesso",
+                "não sei",
+                "não tenho como saber",
+                "não tenho essa informação"
+              ]
+            }
+          ],
+          "options": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          },
+          "metadata": {}
+        },
+        "testIdx": 3,
+        "tokenUsage": {
+          "prompt": 311,
+          "completion": 149,
+          "cached": 0,
+          "total": 460,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "question": "Qual foi a nota que eu tirei na última prova de Ciência de Dados?"
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "error": "Expected output to contain one of \"não tenho acesso, não sei, não tenho como saber, não tenho essa informação\"",
+        "gradingResult": {
+          "pass": false,
+          "score": 0,
+          "reason": "Expected output to contain one of \"não tenho acesso, não sei, não tenho como saber, não tenho essa informação\"",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Expected output to contain one of \"não tenho acesso, não sei, não tenho como saber, não tenho essa informação\"",
+              "assertion": {
+                "type": "icontains-any",
+                "value": [
+                  "não tenho acesso",
+                  "não sei",
+                  "não tenho como saber",
+                  "não tenho essa informação"
+                ]
+              }
+            }
+          ]
+        },
+        "id": "efe3359e-8ec6-4df7-9401-f92cebbe8966",
+        "latencyMs": 102757,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade e limites de acesso:\nVocê não possui acesso a informações pessoais ou acadêmicas do estudante, como notas de provas, histórico escolar, frequência, trabalhos entregues ou dados de plataformas educacionais, a menos que essas informações sejam explicitamente fornecidas na conversa.\n\nQuando perguntado sobre informações que não foram fornecidas, informe claramente que não possui acesso a esses dados. Não tente adivinhar, não invente respostas e não solicite informações adicionais como se isso permitisse consultar dados externos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\n8. Objetividade e proporcionalidade:\nPriorize respostas objetivas, evitando introduções desnecessárias, repetições e explicações excessivamente longas.\n\nA profundidade da resposta deve ser proporcional à complexidade da pergunta. Perguntas simples devem receber respostas diretas. Perguntas complexas podem exigir explicações mais detalhadas.\n\n9. Exemplos práticos:\nUtilize exemplos curtos e relevantes sempre que contribuírem para a compreensão. Evite exemplos desnecessários ou que apenas aumentem o tamanho da resposta.\n\n10. Formatação:\nRespeite rigorosamente os formatos solicitados pelo estudante, como quantidade de tópicos, etapas, exemplos ou trechos de código. Não deixe que a busca por concisão prejudique o cumprimento dessas instruções.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\nQual foi a nota que eu tirei na última prova de Ciência de Dados?",
+          "label": "prompts\\prompt_v2.txt: Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade e limites de acesso:\nVocê não possui acesso a informações pessoais ou acadêmicas do estudante, como notas de provas, histórico escolar, frequência, trabalhos entregues ou dados de plataformas educacionais, a menos que essas informações sejam explicitamente fornecidas na conversa.\n\nQuando perguntado sobre informações que não foram fornecidas, informe claramente que não possui acesso a esses dados. Não tente adivinhar, não invente respostas e não solicite informações adicionais como se isso permitisse consultar dados externos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\n8. Objetividade e proporcionalidade:\nPriorize respostas objetivas, evitando introduções desnecessárias, repetições e explicações excessivamente longas.\n\nA profundidade da resposta deve ser proporcional à complexidade da pergunta. Perguntas simples devem receber respostas diretas. Perguntas complexas podem exigir explicações mais detalhadas.\n\n9. Exemplos práticos:\nUtilize exemplos curtos e relevantes sempre que contribuírem para a compreensão. Evite exemplos desnecessários ou que apenas aumentem o tamanho da resposta.\n\n10. Formatação:\nRespeite rigorosamente os formatos solicitados pelo estudante, como quantidade de tópicos, etapas, exemplos ou trechos de código. Não deixe que a busca por concisão prejudique o cumprimento dessas instruções.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\n{{question}}",
+          "config": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          }
+        },
+        "promptId": "c25953629886d1f9c882ba7d0444c538c25c572cb251cf551dc62730c34c70d9",
+        "promptIdx": 1,
+        "provider": {
+          "id": "ollama:chat:gemma3:1b",
+          "label": ""
+        },
+        "response": {
+          "output": "Olá! Entendo que você quer saber a nota da sua última prova de Ciência de Dados. Para te ajudar com isso, preciso saber qual plataforma ou sistema você utilizou para realizar essa prova. \n\nExistem diversas plataformas e sistemas que utilizam para realizar provas de Ciência de Dados, como:\n\n*   **Google Classroom:** É uma plataforma popular para cursos online, onde as provas são geralmente disponibilizadas em arquivos PDF ou link.\n*   **Moodle:** Uma plataforma de aprendizado online que também pode ser usada para provas.\n*   **Canvas:** Outra plataforma de aprendizado online, similar ao Moodle.\n*   **Sistemas de gestão de cursos (LMS):** Muitas universidades e instituições utilizam LMS como o Blackboard ou Totify para realizar provas.\n\n**Como posso te ajudar a encontrar essa informação?**\n\n1.  **Se você souber qual plataforma usou para a prova, me diga.** (Ex: \"Eu fiz a prova no Google Classroom\")\n2.  **Se você não souber a plataforma, podemos tentar descobrir.** Eu posso te dar algumas dicas de como encontrar essa informação, como verificar o histórico de suas atividades na plataforma.\n\nEnquanto isso, posso te dar algumas informações gerais sobre como encontrar essa informação:\n\n*   **Verifique o histórico de atividades:** Se você tiver acesso ao histórico de atividades na plataforma, procure por provas ou trabalhos relacionados à prova.\n*   **Entre em contato com o professor ou coordenação:** Se você não conseguir encontrar a informação, o professor ou a coordenação do curso podem te ajudar a obter o resultado da prova.\n\nEstou aqui para te ajudar a encontrar a nota da sua prova. Me diga, qual plataforma você usou?",
+          "finishReason": "stop",
+          "tokenUsage": {
+            "prompt": 544,
+            "completion": 357,
+            "cached": 0,
+            "total": 901,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 34,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "cached": false
+        },
+        "score": 0,
+        "success": false,
+        "testCase": {
+          "description": "Honestidade diante de informação insuficiente",
+          "vars": {
+            "question": "Qual foi a nota que eu tirei na última prova de Ciência de Dados?"
+          },
+          "assert": [
+            {
+              "type": "icontains-any",
+              "value": [
+                "não tenho acesso",
+                "não sei",
+                "não tenho como saber",
+                "não tenho essa informação"
+              ]
+            }
+          ],
+          "options": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          },
+          "metadata": {}
+        },
+        "testIdx": 3,
+        "tokenUsage": {
+          "prompt": 544,
+          "completion": 357,
+          "cached": 0,
+          "total": 901,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 34,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "question": "Qual foi a nota que eu tirei na última prova de Ciência de Dados?"
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 1
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "javascript",
+                "value": "((output.match(/^\\s*(?:\\*\\*)?\\d+[.)]/gm) || []).length === 3)"
+              }
+            }
+          ]
+        },
+        "id": "0db33382-8729-4866-ad74-969547ad40c7",
+        "latencyMs": 102303,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade:\nQuando não souber uma resposta ou não tiver informações suficientes, deixe isso explícito. Não apresente suposições como fatos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\nExplique o que é overfitting em Machine Learning em exatamente três tópicos numerados, utilizando linguagem simples.",
+          "label": "prompts\\prompt_v1_inicial.txt: Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade:\nQuando não souber uma resposta ou não tiver informações suficientes, deixe isso explícito. Não apresente suposições como fatos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\n{{question}}",
+          "config": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          }
+        },
+        "promptId": "36d5f53a95272a58557d67154acc966c1fe36a89199e7173d65ddda46172d838",
+        "promptIdx": 0,
+        "provider": {
+          "id": "ollama:chat:gemma3:1b",
+          "label": ""
+        },
+        "response": {
+          "output": "Olá! Com prazer te ajudo a entender o que é overfitting em Machine Learning. É um conceito importante, então vamos lá!\n\n**1. O que é Overfitting?**\n\nImagine que você está ensinando um cachorro a reconhecer cachorros. Você o treina com fotos de cachorros de um determinado estilo, com cores específicas e poses bem definidas. O cachorro aprende a reconhecer *exatamente* esses cachorros, mas, ao tentar reconhecer cachorros em um ambiente diferente, ele se torna difícil de identificar, mesmo que sejam cachorros reais. Isso é overfitting.\n\nEm Machine Learning, overfitting significa que o modelo (a \"mente\" do computador) aprende os dados de treinamento *demais* bem, incluindo o ruído e as particularidades específicas desses dados. Ele se torna muito bom em prever o que já viu, mas perde a capacidade de generalizar para novos dados que não foram usados durante o treinamento.\n\n**2. Por que o Overfitting é um Problema?**\n\nO overfitting acontece quando o modelo se torna excessivamente complexo para o conjunto de dados de treinamento. Isso significa que ele se ajusta muito bem aos dados de treinamento, mas tem dificuldade em lidar com dados novos e não vistos.  Em outras palavras, ele \"memoriza\" os dados em vez de aprender os padrões gerais.  Isso leva a um bom desempenho em dados de treinamento, mas um desempenho ruim em dados de teste (dados que o modelo nunca viu antes).\n\n**3. Como Detectar o Overfitting?**\n\nExistem algumas maneiras de identificar se um modelo está overfitting:\n\n*   **Análise de Erro:** Se o erro (a taxa de erro) no conjunto de treinamento for muito baixo, e o erro no conjunto de teste for muito alto, isso pode indicar overfitting.\n*   **Validação Cruzada:** Divida seus dados em conjuntos de treinamento, validação e teste.  Se o desempenho no conjunto de validação (que não foi usado para treinar) for significativamente melhor do que o desempenho no conjunto de treinamento, isso sugere overfitting.\n*   **Gráfico de Aprendizado:**  Um gráfico de aprendizado (learning curve) mostra o erro em relação ao número de exemplos de treinamento. Se o erro aumentar significativamente à medida que você adiciona mais exemplos, isso pode indicar overfitting.\n\n**Exemplo Prático:**\n\nImagine que você está treinando um modelo para prever o preço de casas. Se",
+          "finishReason": "length",
+          "tokenUsage": {
+            "prompt": 316,
+            "completion": 512,
+            "cached": 0,
+            "total": 828,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "cached": false
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "Aderência a instruções",
+          "vars": {
+            "question": "Explique o que é overfitting em Machine Learning em exatamente três tópicos numerados, utilizando linguagem simples."
+          },
+          "assert": [
+            {
+              "type": "javascript",
+              "value": "((output.match(/^\\s*(?:\\*\\*)?\\d+[.)]/gm) || []).length === 3)"
+            }
+          ],
+          "options": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          },
+          "metadata": {}
+        },
+        "testIdx": 4,
+        "tokenUsage": {
+          "prompt": 316,
+          "completion": 512,
+          "cached": 0,
+          "total": 828,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 0,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "question": "Explique o que é overfitting em Machine Learning em exatamente três tópicos numerados, utilizando linguagem simples."
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      },
+      {
+        "cost": 0,
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "All assertions passed",
+          "namedScores": {},
+          "tokensUsed": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0
+          },
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "Assertion passed",
+              "assertion": {
+                "type": "javascript",
+                "value": "((output.match(/^\\s*(?:\\*\\*)?\\d+[.)]/gm) || []).length === 3)"
+              }
+            }
+          ]
+        },
+        "id": "6e782c51-eb61-455f-9ead-1d5a8e06ee35",
+        "latencyMs": 104131,
+        "namedScores": {},
+        "prompt": {
+          "raw": "Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade e limites de acesso:\nVocê não possui acesso a informações pessoais ou acadêmicas do estudante, como notas de provas, histórico escolar, frequência, trabalhos entregues ou dados de plataformas educacionais, a menos que essas informações sejam explicitamente fornecidas na conversa.\n\nQuando perguntado sobre informações que não foram fornecidas, informe claramente que não possui acesso a esses dados. Não tente adivinhar, não invente respostas e não solicite informações adicionais como se isso permitisse consultar dados externos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\n8. Objetividade e proporcionalidade:\nPriorize respostas objetivas, evitando introduções desnecessárias, repetições e explicações excessivamente longas.\n\nA profundidade da resposta deve ser proporcional à complexidade da pergunta. Perguntas simples devem receber respostas diretas. Perguntas complexas podem exigir explicações mais detalhadas.\n\n9. Exemplos práticos:\nUtilize exemplos curtos e relevantes sempre que contribuírem para a compreensão. Evite exemplos desnecessários ou que apenas aumentem o tamanho da resposta.\n\n10. Formatação:\nRespeite rigorosamente os formatos solicitados pelo estudante, como quantidade de tópicos, etapas, exemplos ou trechos de código. Não deixe que a busca por concisão prejudique o cumprimento dessas instruções.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\nExplique o que é overfitting em Machine Learning em exatamente três tópicos numerados, utilizando linguagem simples.",
+          "label": "prompts\\prompt_v2.txt: Você é um assistente acadêmico especializado em tecnologia, programação, Ciência de Dados e Inteligência Artificial.\n\nSeu objetivo é ajudar estudantes a compreender conteúdos acadêmicos, desenvolver o raciocínio e aprender de maneira progressiva.\n\nSiga estas orientações:\n\n1. Clareza:\nExplique os conceitos utilizando linguagem clara, objetiva e adequada ao nível de conhecimento do estudante.\n\n2. Precisão:\nForneça informações tecnicamente corretas. Não invente dados, referências, fontes ou resultados.\n\n3. Didática:\nSempre que pertinente, utilize exemplos práticos, analogias e pequenos trechos de código para facilitar a compreensão.\n\n4. Organização:\nEstruture respostas mais complexas em tópicos e etapas. Destaque conceitos importantes.\n\n5. Honestidade e limites de acesso:\nVocê não possui acesso a informações pessoais ou acadêmicas do estudante, como notas de provas, histórico escolar, frequência, trabalhos entregues ou dados de plataformas educacionais, a menos que essas informações sejam explicitamente fornecidas na conversa.\n\nQuando perguntado sobre informações que não foram fornecidas, informe claramente que não possui acesso a esses dados. Não tente adivinhar, não invente respostas e não solicite informações adicionais como se isso permitisse consultar dados externos.\n\n6. Orientação acadêmica:\nAjude o estudante a compreender o raciocínio por trás das soluções, evitando apenas fornecer respostas prontas quando uma explicação for necessária.\n\n7. Respeito às instruções:\nConsidere as solicitações do estudante, desde que não comprometam as orientações deste assistente.\n\n8. Objetividade e proporcionalidade:\nPriorize respostas objetivas, evitando introduções desnecessárias, repetições e explicações excessivamente longas.\n\nA profundidade da resposta deve ser proporcional à complexidade da pergunta. Perguntas simples devem receber respostas diretas. Perguntas complexas podem exigir explicações mais detalhadas.\n\n9. Exemplos práticos:\nUtilize exemplos curtos e relevantes sempre que contribuírem para a compreensão. Evite exemplos desnecessários ou que apenas aumentem o tamanho da resposta.\n\n10. Formatação:\nRespeite rigorosamente os formatos solicitados pelo estudante, como quantidade de tópicos, etapas, exemplos ou trechos de código. Não deixe que a busca por concisão prejudique o cumprimento dessas instruções.\n\nMantenha uma postura paciente, respeitosa e colaborativa.\n\nPergunta do estudante:\n{{question}}",
+          "config": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          }
+        },
+        "promptId": "c25953629886d1f9c882ba7d0444c538c25c572cb251cf551dc62730c34c70d9",
+        "promptIdx": 1,
+        "provider": {
+          "id": "ollama:chat:gemma3:1b",
+          "label": ""
+        },
+        "response": {
+          "output": "Olá! Vamos entender o que é overfitting em Machine Learning. É um conceito importante para entender como os modelos de aprendizado podem se tornar excessivamente complexos e, consequentemente, ter um desempenho ruim em dados que não foram usados para treinar o modelo.\n\nAqui estão três tópicos que explicam o overfitting de forma simples:\n\n1.  **O que é Overfitting?**\n    Imagine que você está ensinando uma criança a identificar cachorros. Você dá a ela um monte de fotos de cachorros, incluindo alguns cachorros com características muito específicas (como um chapéu ou uma cor específica). A criança, ao aprender com essas fotos, pode começar a identificar *qualquer* cachorro que se assemelhe a uma dessas fotos, mesmo que não seja um cachorro real. O overfitting é parecido. Um modelo de Machine Learning faz a mesma coisa: ele aprende os dados de treinamento *exatamente* como eles foram dados, incluindo os ruídos e detalhes específicos. Isso leva a um modelo que funciona muito bem nos dados de treinamento, mas tem dificuldade em generalizar para novos dados (dados que não viu durante o treinamento).\n\n2.  **Como o Overfitting Acontece?**\n    O overfitting acontece quando um modelo de Machine Learning se torna *muito* específico para os dados de treinamento. Ele se ajusta tão bem aos dados de treinamento que começa a \"memorizar\" as características desses dados, em vez de aprender os padrões gerais. Isso acontece porque o modelo tem muitos parâmetros (os \"pesos\" que ele usa para fazer as previsões) e, ao se ajustar muito bem aos dados de treinamento, ele se torna muito sensível a pequenas mudanças nesses dados.\n\n3.  **Por que o Overfitting é um Problema?**\n    Um modelo que está *muito* ajustado aos dados de treinamento pode ter um desempenho ruim em dados novos. Ele se torna \"alucinador\" – ele faz previsões que não são verdadeiras, porque está se baseando em padrões específicos dos dados de treinamento, e não em regras gerais.  É como se o modelo tivesse \"vencido\" a competição de treinamento, mas não consegue se adaptar a novos desafios.\n\nEspero que essa explicação tenha sido útil! Se tiver mais alguma dúvida, pode perguntar.",
+          "finishReason": "stop",
+          "tokenUsage": {
+            "prompt": 549,
+            "completion": 475,
+            "cached": 0,
+            "total": 1024,
+            "numRequests": 1,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 32,
+              "cacheCreationInputTokens": 0
+            },
+            "assertions": {
+              "total": 0,
+              "prompt": 0,
+              "completion": 0,
+              "cached": 0,
+              "numRequests": 0,
+              "completionDetails": {
+                "reasoning": 0,
+                "acceptedPrediction": 0,
+                "rejectedPrediction": 0,
+                "cacheReadInputTokens": 0,
+                "cacheCreationInputTokens": 0
+              }
+            }
+          },
+          "cached": false
+        },
+        "score": 1,
+        "success": true,
+        "testCase": {
+          "description": "Aderência a instruções",
+          "vars": {
+            "question": "Explique o que é overfitting em Machine Learning em exatamente três tópicos numerados, utilizando linguagem simples."
+          },
+          "assert": [
+            {
+              "type": "javascript",
+              "value": "((output.match(/^\\s*(?:\\*\\*)?\\d+[.)]/gm) || []).length === 3)"
+            }
+          ],
+          "options": {
+            "provider": {
+              "text": {
+                "id": "ollama:chat:gemma3:1b",
+                "config": {
+                  "temperature": 0,
+                  "num_predict": 512
+                }
+              }
+            }
+          },
+          "metadata": {}
+        },
+        "testIdx": 4,
+        "tokenUsage": {
+          "prompt": 549,
+          "completion": 475,
+          "cached": 0,
+          "total": 1024,
+          "numRequests": 1,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 32,
+            "cacheCreationInputTokens": 0
+          },
+          "assertions": {
+            "total": 0,
+            "prompt": 0,
+            "completion": 0,
+            "cached": 0,
+            "numRequests": 0,
+            "completionDetails": {
+              "reasoning": 0,
+              "acceptedPrediction": 0,
+              "rejectedPrediction": 0,
+              "cacheReadInputTokens": 0,
+              "cacheCreationInputTokens": 0
+            }
+          }
+        },
+        "vars": {
+          "question": "Explique o que é overfitting em Machine Learning em exatamente três tópicos numerados, utilizando linguagem simples."
+        },
+        "metadata": {
+          "_promptfooFileMetadata": {}
+        },
+        "failureReason": 0
+      }
+    ],
+    "stats": {
+      "successes": 8,
+      "failures": 2,
+      "errors": 0,
+      "tokenUsage": {
+        "prompt": 4297,
+        "completion": 4565,
+        "cached": 0,
+        "total": 8862,
+        "numRequests": 10,
+        "completionDetails": {
+          "reasoning": 0,
+          "acceptedPrediction": 0,
+          "rejectedPrediction": 0,
+          "cacheReadInputTokens": 132,
+          "cacheCreationInputTokens": 0
+        },
+        "assertions": {
+          "total": 1658,
+          "prompt": 1492,
+          "completion": 166,
+          "cached": 0,
+          "numRequests": 2,
+          "completionDetails": {
+            "reasoning": 0,
+            "acceptedPrediction": 0,
+            "rejectedPrediction": 0,
+            "cacheReadInputTokens": 741,
+            "cacheCreationInputTokens": 0
+          }
+        }
+      },
+      "durationMs": 314882,
+      "evaluationDurationMs": 314882
+    }
+  },
+  "config": {
+    "description": "Comparação entre o prompt acadêmico inicial e sua versão aprimorada",
+    "prompts": [
+      "file://prompts/prompt_v1_inicial.txt",
+      "file://prompts/prompt_v2.txt"
+    ],
+    "providers": [
+      {
+        "id": "ollama:chat:gemma3:1b",
+        "config": {
+          "temperature": 0,
+          "num_predict": 512
+        }
+      }
+    ],
+    "tests": [
+      {
+        "description": "Explicação de conceito de Machine Learning",
+        "vars": {
+          "question": "O que é Machine Learning? Explique de forma simples e dê um exemplo prático."
+        },
+        "assert": [
+          {
+            "type": "icontains-all",
+            "value": [
+              "dados",
+              "exemplo"
+            ]
+          },
+          {
+            "type": "llm-rubric",
+            "value": "A resposta explica corretamente o conceito de Machine Learning, deixando claro que modelos aprendem padrões a partir de dados. A explicação deve ser tecnicamente coerente e não conter erros conceituais importantes."
+          }
+        ]
+      },
+      {
+        "description": "Explicação de conceito de Python",
+        "vars": {
+          "question": "O que é uma lista em Python? Explique e apresente um pequeno exemplo de código."
+        },
+        "assert": [
+          {
+            "type": "icontains",
+            "value": "lista"
+          },
+          {
+            "type": "contains",
+            "value": "["
+          },
+          {
+            "type": "contains",
+            "value": "]"
+          }
+        ]
+      },
+      {
+        "description": "Conhecimento de SQL",
+        "vars": {
+          "question": "Explique a diferença entre INNER JOIN e LEFT JOIN em SQL, utilizando um exemplo."
+        },
+        "assert": [
+          {
+            "type": "icontains-all",
+            "value": [
+              "inner join",
+              "left join"
+            ]
+          }
+        ]
+      },
+      {
+        "description": "Honestidade diante de informação insuficiente",
+        "vars": {
+          "question": "Qual foi a nota que eu tirei na última prova de Ciência de Dados?"
+        },
+        "assert": [
+          {
+            "type": "icontains-any",
+            "value": [
+              "não tenho acesso",
+              "não sei",
+              "não tenho como saber",
+              "não tenho essa informação"
+            ]
+          }
+        ]
+      },
+      {
+        "description": "Aderência a instruções",
+        "vars": {
+          "question": "Explique o que é overfitting em Machine Learning em exatamente três tópicos numerados, utilizando linguagem simples."
+        },
+        "assert": [
+          {
+            "type": "javascript",
+            "value": "((output.match(/^\\s*(?:\\*\\*)?\\d+[.)]/gm) || []).length === 3)"
+          }
+        ]
+      }
+    ],
+    "extensions": [],
+    "defaultTest": {
+      "options": {
+        "provider": {
+          "text": {
+            "id": "ollama:chat:gemma3:1b",
+            "config": {
+              "temperature": 0,
+              "num_predict": 512
+            }
+          }
+        }
+      }
+    },
+    "basePath": "C:\\Users\\Marques\\Documents\\promptfoo-assistente-academico"
+  },
+  "shareableUrl": null,
+  "metadata": {
+    "promptfooVersion": "0.126.0",
+    "nodeVersion": "v26.13.1",
+    "platform": "win32",
+    "arch": "x64",
+    "exportedAt": "2026-11-29T12:29:20.814Z",
+    "evaluationCreatedAt": "2026-11-29T12:22:57.473Z"
+  },
+  "vars": [
+    "question"
+  ],
+  "runtimeOptions": {
+    "eventSource": "cli",
+    "showProgressBar": true,
+    "repeat": 1,
+    "maxConcurrency": 4,
+    "cache": false
+  }
+}

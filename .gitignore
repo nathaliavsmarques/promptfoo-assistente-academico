@@ -1,0 +1,17 @@
+﻿# Dependências e ambientes locais
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# Arquivos de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Cache e arquivos temporários
+.promptfoo/
+.cache/
+*.log
+.DS_Store
+Thumbs.db
