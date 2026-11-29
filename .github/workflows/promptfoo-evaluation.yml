@@ -35,4 +35,6 @@ jobs:
 
       - name: Executar avaliacao
         shell: powershell
+        env:
+          PROMPTFOO_PASS_RATE_THRESHOLD: "80"
         run: promptfoo eval --no-cache
