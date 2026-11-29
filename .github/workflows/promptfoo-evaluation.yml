@@ -1,0 +1,38 @@
+﻿name: Promptfoo Evaluation
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  evaluate:
+    runs-on: self-hosted
+
+    steps:
+      - name: Checkout do repositorio
+        uses: actions/checkout@v4
+
+      - name: Verificar Node.js
+        shell: powershell
+        run: node --version
+
+      - name: Verificar Promptfoo
+        shell: powershell
+        run: promptfoo --version
+
+      - name: Verificar Ollama e modelo
+        shell: powershell
+        run: |
+          ollama --version
+          ollama list
+          Invoke-RestMethod -Uri "http://localhost:11434/api/tags" -Method Get
+
+      - name: Validar configuracao do Promptfoo
+        shell: powershell
+        run: promptfoo validate
+
+      - name: Executar avaliacao
+        shell: powershell
+        run: promptfoo eval --no-cache
